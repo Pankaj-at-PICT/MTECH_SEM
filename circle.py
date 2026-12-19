@@ -2,4 +2,4 @@
 qwerty uiop
 asdfghjkl
 zxcvbnnm
-qwerty ui
+qwerty uio
